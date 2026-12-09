@@ -45,6 +45,11 @@ jobs:
       - name: Open the book on its series cover page
         run: cp assets/series-entry.html output/output/web/index.html
 
+      - name: Include the separate learning-outcomes reference
+        run: |
+          mkdir -p output/output/web/specification
+          cp specification/index.html output/output/web/specification/index.html
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
