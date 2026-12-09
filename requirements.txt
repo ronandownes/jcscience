@@ -1,1 +1,3 @@
 pretext==2.45.0
+# PreTeXt 2.45 stylesheets require local XML entity expansion.
+lxml==6.1.1
