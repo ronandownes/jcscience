@@ -145,4 +145,18 @@
       <p>Cosmology is a strong example of model-based science: observations constrain models, models make predictions and new measurements may support, refine or challenge them.</p>
     </subsection>
   </section>
+  <section xml:id="shannon-rainfall"><title>Reading rainfall at Shannon Airport</title>
+    <subsection><title>Read less</title>
+      <p>How much rain fell? How long did it rain? Say what is different about these two questions. A rain gauge measures depth in millimetres. An hourly reading tells you how much fell during that hour.</p>
+      <p>Open the <url href="external/shannon-rainfall.html">rainfall graph and quiz</url>. Move the slider to an hour. Read the time, the amount and its unit aloud.</p>
+    </subsection>
+    <subsection><title>Standard</title>
+      <p>Compare two hourly readings from the same day. Write a two-sentence weather report giving the station, date, both times and amounts. Use a comparison word such as “more”, “less” or “equal”. Ask a partner to identify the two bars from your report.</p>
+      <p>The quiz checks graph reading, units and the scope of a claim (three marks). Assess the report separately: one mark each for station and date, two accurate time–amount pairs with units, a valid comparison and a justified limit. Revise one sentence after feedback.</p>
+    </subsection>
+    <subsection><title>Go deeper</title>
+      <p>Suppose the station recorded 2 mm in one hour. Describe two different patterns of rain within the hour that could produce that total. What extra measurements would let you distinguish them? Explain why a missing reading cannot be counted as a dry hour.</p>
+      <p>The Met Éireann feed updates daily. Record the date as well as the time so a reader can identify your evidence. If the feed is unavailable, the graph labels the saved observations and gives their date.</p>
+    </subsection>
+  </section>
 </chapter>
