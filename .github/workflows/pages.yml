@@ -34,6 +34,11 @@ jobs:
       - name: Show PreTeXt version
         run: pretext --version
 
+      - name: Set up Node for the Tacoma book theme
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
       - name: Build web book
         run: pretext build web
 
